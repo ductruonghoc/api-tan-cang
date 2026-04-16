@@ -1,0 +1,14 @@
+.git
+.gitignore
+.venv
+__pycache__
+.pytest_cache
+.mypy_cache
+logs
+db
+faiss_store
+media
+*.pyc
+*.pyo
+*.pyd
+.env

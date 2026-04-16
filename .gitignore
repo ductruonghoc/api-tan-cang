@@ -1,0 +1,39 @@
+# Vscode
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Environment
+.env
+
+# Database & indexes
+db/*.db
+db/*.db-shm
+db/*.db-wal
+db/sharepoint_manifest.json
+faiss_store/
+
+# Logs
+logs/
+
+# Media uploads
+media/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+#Compressed files
+*.zip
+*.rar
+
+#Backups
+backups/
